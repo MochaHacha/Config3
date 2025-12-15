@@ -76,4 +76,7 @@ def main():
         print_test_mode(ir)
         
 if __name__ == "__main__":
+
     main()
+
+#python assembler.py input.json output.bin --test  
