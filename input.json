@@ -1,0 +1,23 @@
+[
+  {
+    "cmd": "LOAD_CONST",
+    "addr": 704,
+    "const": 204
+  },
+  {
+    "cmd": "READ_MEM",
+    "to_addr": 735,
+    "from_addr": 279
+  },
+  {
+    "cmd": "WRITE_MEM",
+    "to_addr": 46,
+    "value_addr": 767
+  },
+  {
+    "cmd": "SGN",
+    "offset": 1,
+    "to_addr": 893,
+    "addr_ptr": 20
+  }
+]
