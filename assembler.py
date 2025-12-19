@@ -13,6 +13,7 @@ OP_SGN        = 35
 def parse_args():
     parser = argparse.ArgumentParser()
     parser.add_argument("input_file")
+    parser.add_argument("output_file")
     parser.add_argument("--test", action="store_true")
     return parser.parse_args()
 
